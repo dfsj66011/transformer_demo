@@ -1,0 +1,5 @@
+{
+  "name": "Transformer Explainer",
+  "description": "An interactive educational platform visualizing the internal mechanisms of the Transformer architecture, focusing on Self-Attention.",
+  "requestFramePermissions": []
+}
